@@ -177,6 +177,7 @@ public:
       {
         if (!stub->correction_limiter.reached_limit())
         {
+          stub->correction_limiter.hello_world();
           // This participant is unregistered, even though we expected it to be
           RCLCPP_WARN(
             node.get_logger(),
